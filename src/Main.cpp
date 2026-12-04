@@ -7,7 +7,9 @@ int main()
 	
 	NOE_ReproduceMusica(0, 100, 100);
 	
-	while(!NOE_ObtenTeclaPulsada(NOE_TECLA_ESCAPE))
+	// Pantalla de bienvenida
+	
+	while(!NOE_ObtenTeclaAbajo(NOE_TECLA_ESPACIO))
 	{
 		NOE_Actualiza();
 		
@@ -17,6 +19,12 @@ int main()
 		
 		NOE_MuestraPantalla();
 	}
+	
+	
+	
+	
+	
+	
 
 	NOE_ParaMusica();
 	
