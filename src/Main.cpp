@@ -21,14 +21,14 @@ int main()
 	}
 	
 	// Pantalla de juego
-	
+	char texto[1024];
 	int salir;
 	int siguienteNumero;
 	int numeroSorteo;
 	
 	salir = 0;
-	siguienteNumero = 0;
-
+	siguienteNumero = 0;	
+	
 	while(!salir)
 	{
 
@@ -36,6 +36,7 @@ int main()
 		siguienteNumero = 0;
 		
 		printf("Numero actual %d\n", numeroSorteo);
+		sprintf(texto, "NUMERO %d", numeroSorteo);
 		
 		while(!siguienteNumero && !salir)
 		{
@@ -48,12 +49,13 @@ int main()
 			else if(NOE_ObtenTeclaAbajo(NOE_TECLA_ESCAPE))
 			{
 				salir = 1;
-			}				
+			}		
 			
 			NOE_LimpiaPantalla(0, 0, 0);
 			NOE_DibujaDecorado(1);
-			NOE_DibujaSprite(0, 100, 100, 64, 64, 0, 0);
-			
+			NOE_DibujaSprite(0, 100, 100, 200, 600, 0, 0);
+			NOE_DibujaTexto(texto, 625, 400, 50, 50, 0);
+
 			NOE_MuestraPantalla();
 		}	
 		
