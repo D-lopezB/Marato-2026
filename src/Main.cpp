@@ -51,7 +51,7 @@ int main()
 			}				
 			
 			NOE_LimpiaPantalla(0, 0, 0);
-			NOE_DibujaDecorado(0);
+			NOE_DibujaDecorado(1);
 			NOE_DibujaSprite(0, 100, 100, 64, 64, 0, 0);
 			
 			NOE_MuestraPantalla();
